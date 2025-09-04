@@ -1,0 +1,641 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: "Inter Tight", sans-serif !important;
+}
+
+.containers_sec {
+  max-width: 80%;
+  margin: auto;
+}
+
+.submain_head {
+  color: #0a70c1;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.main_page_text {
+  font-size: 18px;
+}
+
+.watco_bg {
+  background: url("../../imgs/home/warco_bg.png") no-repeat;
+  width: 100%;
+  height: 100%;
+
+  background-size: contain;
+}
+
+.overall_decode .containers_sec,
+.trusted_sec .containers_sec,
+.build_sec .containers_sec,
+.client_says_sec .containers_sec,
+.send_quote .containers_sec {
+  position: relative;
+}
+.warco_img {
+  position: absolute;
+  bottom: -150px;
+
+  max-width: 100%;
+  opacity: 0.5;
+}
+/* banner style start */
+
+.banner_cont .row .col-12 {
+  padding: 0px !important;
+}
+.banner_left_bg {
+  background-color: #40ab46;
+  width: 100%;
+  height: 100%;
+}
+
+.banner_text_sec {
+  padding: 0px 15% 0px 0px;
+  align-items: start;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.banner_main_text {
+  font-size: 60px;
+}
+
+.banner_sub_text {
+  font-size: 20px;
+}
+
+.containers {
+  max-width: 94%;
+  margin-left: auto;
+}
+
+.exbutton {
+  max-width: 50%;
+}
+
+.banner_right_img_sec {
+  position: relative;
+}
+
+.overlaysec {
+  position: absolute;
+  top: 45%;
+  left: -15%;
+  right: auto;
+}
+
+.overlay_img {
+  max-width: 70%;
+  margin-top: -50px;
+  display: block;
+}
+
+.explorebtn {
+  transition: 0.3s !important;
+}
+.explorebtn:hover {
+  background-color: #f1c40f !important;
+  transition: 0.3s !important;
+  transform: scale(1.05);
+  font-weight: bold;
+  color: #fff !important;
+}
+
+/* banner style end */
+
+/* overall_decode style start */
+
+.overall_decode {
+  background-color: #eeffef;
+  padding: 50px 0px 50px 0px;
+}
+
+.overall_decode .watco_bg .row {
+  padding-bottom: 80px;
+}
+
+.counterimg {
+  max-width: 100px;
+  margin-right: 20px;
+}
+
+.counter,
+.span {
+  font-size: 40px;
+  color: #263640;
+  font-weight: bold;
+}
+
+.overallsec {
+  align-items: start;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.overall_decode .watco_bg {
+  background-position: left;
+  margin-bottom: -100px;
+  z-index: 999999;
+  position: relative;
+}
+
+/* overall_decode style end  */
+
+/* trusted_sec style start */
+
+.trusted_sec {
+  background-color: #f1f9ff;
+  padding: 50px 0px;
+}
+
+.trust_client_bg:hover {
+  transform: scale(1.02);
+  transition: 0.3s;
+}
+.trust_client_bg {
+  width: 100%;
+  height: 130px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  background-color: #fff;
+  padding: 30px 50px;
+  margin-bottom: 50px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px,
+    rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px,
+    rgba(0, 0, 0, 0.07) 0px 16px 16px;
+}
+
+.trust_client_bg img {
+  max-width: 100%;
+  margin: auto;
+}
+
+.trust_head_text {
+  font-size: 30px;
+  color: #0a70c1;
+  margin: 20px 0px;
+  font-weight: 700;
+}
+
+.trust_text {
+  font-size: 18px;
+  color: #929a9f;
+}
+.readmore_btn {
+  z-index: 99;
+  position: relative;
+  transition: 0.3s;
+  background-color: #40ab46 !important;
+  color: #fff !important;
+  /* padding: 10px 20px 10px 0px !important; */
+}
+
+.readmore_btn:hover {
+  background-color: #f1c40f !important;
+  transition: 0.3s;
+  transform: scale(1.05);
+  font-weight: bold;
+}
+
+/* trusted_sec style end */
+
+/* build_sec style start */
+.build_sec {
+  padding: 50px 0px;
+  background-color: #eeffef;
+}
+
+.build_sec .containers_sec .watco_bg {
+  background-position: bottom;
+  margin-bottom: -100px;
+  z-index: 999999;
+  position: relative;
+}
+
+/* build_sec style end */
+
+/* client_says_sec style start */
+
+.client_says_sec {
+  background-color: #0a70c1;
+  padding: 50px 0px;
+}
+
+.trusted_sec .containers_sec .watco_bg {
+  background-position: bottom;
+  margin-bottom: -100px;
+  z-index: 999999;
+  position: relative;
+}
+#mbls {
+  display: none;
+}
+.client_imgs {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bg_gray {
+  background-color: #ffff;
+  padding: 70px 60px;
+  border-radius: 20px;
+  position: relative;
+
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 50px;
+}
+
+.double_quote {
+  position: absolute;
+  top: 45px;
+  left: 15px;
+  max-width: 35px;
+}
+
+.client_says_sec .containers_sec .watco_bg {
+  background-position: bottom;
+  margin-bottom: -100px;
+  z-index: 999999;
+  position: relative;
+}
+
+/* client_says_sec style end  */
+
+/* send_quote style start */
+.send_quote {
+  background-color: #f1f9ff;
+  padding: 50px 0px;
+}
+
+.send_quote_cont {
+  background: linear-gradient(
+    90deg,
+    rgba(179, 190, 205, 1) 100%,
+    rgba(193, 204, 219, 1) 100%
+  );
+  margin-bottom: 0px;
+}
+
+.email {
+  height: 50px;
+  width: 100%;
+  border-bottom-left-radius: 10px !important;
+  border-top-left-radius: 10px !important;
+  outline: 0;
+  border: 0;
+  padding: 10px;
+}
+
+.subbtn {
+  height: 50px;
+  width: 220px;
+  background-color: #0a70c1 !important;
+  border-radius: 0 !important;
+  border-bottom-right-radius: 10px !important;
+  border-top-right-radius: 10px !important;
+}
+
+.get_fee_sec {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* send_quote style end */
+
+@media screen and (max-width: 1599px) and (min-width: 1200px) {
+  .overlaysec {
+    top: 42%;
+  }
+
+  .overlay_img {
+    max-width: 60%;
+  }
+
+  .trust_client_bg {
+    width: 100%;
+    height: 120px;
+  }
+}
+
+@media screen and (max-width: 1299px) and (min-width: 1100px) {
+  .trust_client_bg {
+    width: 100%;
+    height: 100px;
+  }
+
+  .counterimg {
+    margin-right: 10px;
+  }
+
+  .counter,
+  .span {
+    font-size: 35px;
+  }
+}
+@media screen and (max-width: 1199px) and (min-width: 1100px) {
+  .submain_head {
+    font-size: 40px;
+  }
+  .overlaysec {
+    top: 42%;
+  }
+
+  .overlay_img {
+    max-width: 50%;
+  }
+
+  .banner_main_text {
+    font-size: 45px;
+  }
+
+  .banner_sub_text {
+    margin-top: -30px;
+  }
+
+  .counterimg {
+    max-width: 70px;
+  }
+
+  .counter,
+  .span {
+    font-size: 30px;
+  }
+
+  .subbtn {
+    height: 50px;
+    width: 230px;
+  }
+}
+
+@media screen and (max-width: 1099px) and (min-width: 993px) {
+  .submain_head {
+    font-size: 35px;
+  }
+  .overlaysec {
+    top: 42%;
+  }
+
+  .overlay_img {
+    max-width: 50%;
+  }
+
+  .banner_main_text {
+    font-size: 40px;
+  }
+
+  .banner_sub_text {
+    margin-top: -30px;
+  }
+
+  .counterimg {
+    max-width: 70px;
+  }
+
+  .counter,
+  .span {
+    font-size: 30px;
+  }
+
+  .subbtn {
+    height: 50px;
+    width: 250px;
+  }
+
+  .trust_client_bg {
+    width: 100%;
+    height: 80px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .overallsec .submain_head,
+  .overallsec p {
+    text-align: center;
+    margin: auto;
+  }
+
+  .overallsec p {
+    margin-bottom: 30px !important;
+  }
+
+  .submain_head {
+    font-size: 35px;
+  }
+
+  .send_quote_cont .submain_head {
+    margin-bottom: 10px !important;
+    margin-top: 30px;
+  }
+  .send_quote_cont form {
+    margin-bottom: 30px;
+  }
+  .subbtn {
+    height: 50px;
+    width: 200px;
+  }
+
+  .email {
+    width: 90%;
+  }
+
+  .containers_sec,
+  .containers {
+    max-width: 85% !important;
+
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .banner_text_sec {
+    padding: 0px;
+  }
+
+  .banner_main_text {
+    font-size: 40px;
+    margin-top: 20px;
+  }
+
+  .banner_img {
+    margin-bottom: 50px;
+  }
+}
+@media screen and (max-width: 992px) and (min-width: 768px) {
+  .quote_imgs {
+    max-width: 250px !important;
+    position: absolute;
+    bottom: 0;
+    left: -50px;
+  }
+
+  .workbg {
+    margin-bottom: 50px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .overallsec .submain_head,
+  .overallsec p {
+    text-align: center;
+    margin: auto;
+  }
+
+  .overallsec p {
+    margin-bottom: 30px !important;
+  }
+
+  .counter,
+  .span {
+    font-size: 30px;
+  }
+
+  .submain_head {
+    font-size: 30px;
+  }
+
+  .send_quote_cont .submain_head {
+    margin-bottom: 10px !important;
+    margin-top: 30px;
+  }
+  .send_quote_cont form {
+    margin-bottom: 30px;
+  }
+  .subbtn {
+    height: 50px;
+    width: 190px;
+  }
+
+  .email {
+    width: 90%;
+  }
+
+  .containers_sec,
+  .containers {
+    max-width: 85% !important;
+
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .banner_text_sec {
+    padding: 0px;
+  }
+
+  .banner_main_text {
+    font-size: 40px;
+    margin-top: 20px;
+  }
+
+  .banner_img {
+    margin-bottom: 50px;
+  }
+
+  .readmore_btn {
+    margin-bottom: 50px;
+  }
+
+  .bg_gray {
+    padding: 50px 40px;
+  }
+  .quote_imgs {
+    display: none;
+  }
+
+  .bg_gray {
+    max-width: 100%;
+  }
+
+  .explorebtn {
+    margin-bottom: 50px;
+  }
+
+  #mbls {
+    display: block;
+  }
+  .client_imgs {
+    display: none;
+  }
+
+  .client_main_imgs {
+    max-width: 100%;
+  }
+
+  #mbls .col-12 {
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+  }
+
+  .client_imgs1 {
+    max-width: 70%;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .button_sec {
+    display: inline-block !important;
+    flex-direction: column;
+    margin-bottom: 50px;
+  }
+
+  .button_sec .btn {
+    width: 100%;
+    display: inline-block;
+  }
+
+  .exbutton {
+    max-width: 100%;
+  }
+
+  .overlaysec {
+    top: 42%;
+    left: -12%;
+  }
+
+  .overlay_img {
+    max-width: 50%;
+  }
+
+  .form_sec div {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .form_sec {
+    width: 100%;
+  }
+
+  .send_quote_cont {
+    padding: 0px 20px;
+  }
+
+  .email {
+    margin-bottom: 20px;
+  }
+  .email,
+  .subbtn {
+    border-radius: 10px !important;
+    width: 100%;
+  }
+}
